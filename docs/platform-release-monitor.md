@@ -18,8 +18,8 @@ _Last updated: 2026-12-16_
 
 | Platform | Version | EOL Date | Status | Notes |
 |---|---|---|---|---|
-| ubuntu | 20.04 | 2025-05-31 | 🔴 EOL CRITICAL | Ubuntu 20.04 LTS (Focal) |
-| ubuntu | 22.04 | 2027-06-01 | 🟡 EOL WARNING | Ubuntu 22.04 LTS (Jammy) |
+| ubuntu | 20.04 | 2025-05-31 | 🟡 EOL WARNING | Ubuntu 20.04 LTS (Focal) |
+| ubuntu | 22.04 | 2027-06-01 | SUPPORTED | Ubuntu 22.04 LTS (Jammy) |
 | ubuntu | 24.04 | 2029-05-31 | SUPPORTED | Ubuntu 24.04 LTS (Noble) |
 | ubuntu | 26.04 | 2031-05-29 | IN PROGRESS | Ubuntu 26.04 LTS |
 | rhel | 8 | 2029-05-31 | SUPPORTED | RHEL 8.x |
@@ -42,17 +42,17 @@ _Last updated: 2026-12-16_
 | Platform | Version | EOL Date | Status | Notes |
 |---|---|---|---|---|
 | amazon-linux | 2023 | 2029-06-30 | SUPPORTED | Amazon Linux 2023 (ECS/EC2 base) |
-| eks | 1.29 | 2025-03-23 | 🔴 EOL CRITICAL | EKS k8s 1.29 |
-| eks | 1.30 | 2025-07-23 | 🔴 EOL CRITICAL | EKS k8s 1.30 |
-| eks | 1.31 | 2025-11-26 | 🔴 EOL CRITICAL | EKS k8s 1.31 |
+| eks | 1.29 | 2025-03-23 | 🟡 EOL WARNING | EKS k8s 1.29 |
+| eks | 1.30 | 2025-07-23 | 🟡 EOL WARNING | EKS k8s 1.30 |
+| eks | 1.31 | 2025-11-26 | 🟡 EOL WARNING | EKS k8s 1.31 |
 
 ### Azure & GCP
 
 | Platform | Version | EOL Date | Status | Notes |
 |---|---|---|---|---|
-| aks | 1.29 | 2025-03-31 | 🔴 EOL CRITICAL | AKS k8s 1.29 |
-| aks | 1.30 | 2025-08-22 | 🔴 EOL CRITICAL | AKS k8s 1.30 |
-| aks | 1.31 | 2025-11-01 | 🔴 EOL CRITICAL | AKS k8s 1.31 |
+| aks | 1.29 | 2025-03-31 | 🟡 EOL WARNING | AKS k8s 1.29 |
+| aks | 1.30 | 2025-08-22 | 🟡 EOL WARNING | AKS k8s 1.30 |
+| aks | 1.31 | 2025-11-01 | 🟡 EOL WARNING | AKS k8s 1.31 |
 
 ## CI/CD form factors
 
@@ -63,21 +63,16 @@ _Last updated: 2026-12-16_
 
 ## Today's Findings
 
-**12 finding(s)** — 7 P0, 5 P1
+**7 finding(s)** — 0 P0, 7 P1
 
-[Compatibility Matrix](https://aembit.atlassian.net/wiki/spaces/ENGINEERIN/pages/1795031044/Edge+Platform+Compatibility+Matrix) · [Latest run](https://github.com/roopashar/mytest/actions/runs/49709000168)
+[Compatibility Matrix](https://aembit.atlassian.net/wiki/spaces/ENGINEERIN/pages/1795031044/Edge+Platform+Compatibility+Matrix) · [Latest run](https://github.com/roopashar/mytest/actions/runs/49872682070)
 
 | Priority | Type | Platform | Detail |
 |---|---|---|---|
-| P0 | EOL critical | EKS k8s 1.31 | 2025-11-26 (-385d) |
-| P0 | EOL critical | AKS k8s 1.31 | 2025-11-01 (-410d) |
-| P0 | EOL critical | AKS k8s 1.30 | 2025-08-22 (-481d) |
-| P0 | EOL critical | EKS k8s 1.30 | 2025-07-23 (-511d) |
-| P0 | EOL critical | Ubuntu 20.04 LTS (Focal) | 2025-05-31 (-564d) |
-| P0 | EOL critical | AKS k8s 1.29 | 2025-03-31 (-625d) |
-| P0 | EOL critical | EKS k8s 1.29 | 2025-03-23 (-633d) |
-| P1 | Lambda runtime news | AWS Resilience Hub adds three new capabilities |  — [link](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-resilience-hub-adds-three-new-capabilities/) |
-| P1 | Lambda runtime news | AWS Service Availability Updates |  — [link](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/) |
-| P1 | Lambda runtime news | Amazon SES Mail Manager now logs SMTP relay rejections |  — [link](https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/) |
-| P1 | EOL warning | Ubuntu 22.04 LTS (Jammy) | 2027-06-01 (167d) |
-| P1 | New release | GitLab Runner 19.7 | 2027-03-18 |
+| P1 | EOL warning | EKS k8s 1.31 | 2025-11-26 (-385d) |
+| P1 | EOL warning | AKS k8s 1.31 | 2025-11-01 (-410d) |
+| P1 | EOL warning | AKS k8s 1.30 | 2025-08-22 (-481d) |
+| P1 | EOL warning | EKS k8s 1.30 | 2025-07-23 (-511d) |
+| P1 | EOL warning | Ubuntu 20.04 LTS (Focal) | 2025-05-31 (-564d) |
+| P1 | EOL warning | AKS k8s 1.29 | 2025-03-31 (-625d) |
+| P1 | EOL warning | EKS k8s 1.29 | 2025-03-23 (-633d) |
